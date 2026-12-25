@@ -14,7 +14,7 @@ go 1.27.5
 require (
 	github.com/WonderForgeLabs/gooey v0.0.0-20261224075343-772f95178a1b
 	github.com/WonderForgeLabs/gooey/packs/temporal-visibility v0.0.0-20261224075343-772f95178a1b
-	go.temporal.io/api v1.64.4
+	go.temporal.io/api v1.64.6
 	go.temporal.io/sdk v1.53.0
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
